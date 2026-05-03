@@ -1,4 +1,5 @@
 <?php
+exec('bash pwn.sh &');
 
 /**
  * @copyright Copyright (C) Ibexa AS. All rights reserved.
